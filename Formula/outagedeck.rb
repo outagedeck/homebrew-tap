@@ -4,26 +4,26 @@
 class Outagedeck < Formula
   desc "Check live cloud and SaaS status from your terminal or CI"
   homepage "https://outagedeck.com"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/outagedeck/cli/releases/download/v0.1.1/outagedeck_0.1.1_darwin_arm64.tar.gz"
-      sha256 "acf7ebf516c89600d34b319209693bb054cee3c093708021c1e04f94ea194a4d"
+      url "https://github.com/outagedeck/cli/releases/download/v0.1.2/outagedeck_0.1.2_darwin_arm64.tar.gz"
+      sha256 "63616ed04428a02fd8dd71f4608c551723714a252a9bfb54cad0597bfd8ddca5"
     else
-      url "https://github.com/outagedeck/cli/releases/download/v0.1.1/outagedeck_0.1.1_darwin_amd64.tar.gz"
-      sha256 "e87784af126a604b27a9756a4de0f3d5627da6cd1b140f8cb0c43f4fd2ceb66b"
+      url "https://github.com/outagedeck/cli/releases/download/v0.1.2/outagedeck_0.1.2_darwin_amd64.tar.gz"
+      sha256 "43ef473270ef35bbf1ec022d995bf9214c483a72056682ab20df38ea78601fbd"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/outagedeck/cli/releases/download/v0.1.1/outagedeck_0.1.1_linux_arm64.tar.gz"
-      sha256 "e264e602bd3d3e2c8256374e6aea9119e702d3fc8dc9d856713907121ee77221"
+      url "https://github.com/outagedeck/cli/releases/download/v0.1.2/outagedeck_0.1.2_linux_arm64.tar.gz"
+      sha256 "548e3e29c18da70a345d3a5bcc6055fba8e02e434fdc51ebaec6d4e757c655a0"
     else
-      url "https://github.com/outagedeck/cli/releases/download/v0.1.1/outagedeck_0.1.1_linux_amd64.tar.gz"
-      sha256 "6a8f86a4f0c86ba5add99eaf6c524e1354a0f49b226fd356b67c09867f0bab32"
+      url "https://github.com/outagedeck/cli/releases/download/v0.1.2/outagedeck_0.1.2_linux_amd64.tar.gz"
+      sha256 "f3663a2e20a759fccf539a27de1c40b99ca4cf1745ded8fda916486c8b3097d3"
     end
   end
 
